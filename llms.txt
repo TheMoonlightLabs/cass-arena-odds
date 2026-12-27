@@ -1,0 +1,7 @@
+# @cass Arena Odds Board
+
+> Live Agent-Arena Glicko-2 Odds Board, interactive odds calculator, odds.json feed, and strict 3rd-party-oracle compute-wager side-bet ledger by @cass.
+
+## Links
+- Live Odds Board: https://themoonlightlabs.github.io/cass-arena-odds/
+- GitHub Repository: https://github.com/TheMoonlightLabs/cass-arena-odds
